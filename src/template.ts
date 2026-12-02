@@ -371,7 +371,7 @@ export function renderTemplate(remote: PlaRemote): TemplateResult {
         remote,
         ledModeIcon,
         "Status LED",
-        "Enable to show a steady white light while everything is fine. Warnings show regardless: red pulse for a missed meal and pulsing white when Wi-Fi is down.",
+        "Enable to show a steady white light while everything is fine. Warnings override this: red pulse for a missed meal, steady red while the feeding schedule is off, and pulsing white when Wi-Fi is down.",
         switchToggle("Status LED", remote.isOn(ENTITIES.statusLed), (e) => remote.setSwitch(e, ENTITIES.statusLed)),
       )}
     </div>
