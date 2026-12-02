@@ -449,10 +449,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@material-symbols/svg-400@npm:^0.48.3":
-  version: 0.48.3
-  resolution: "@material-symbols/svg-400@npm:0.48.3"
-  checksum: 10c0/2f3f43f8627f07701283164943a3d31d540e51f36f0185777de957aaa375d3ef8a5090c6a05c944fae0249d2a604e3b246979dadb7eb11b6a0d066d1de571587
+"@material-symbols/svg-400@npm:^0.49.0":
+  version: 0.49.0
+  resolution: "@material-symbols/svg-400@npm:0.49.0"
+  checksum: 10c0/c16b90d32a4cdfb3018167f7ae2a94218405ff4b8ed020d4cbb775b7cd2487768c92f21cb62ba365849e8ea130bdc7419ba17507deeba97814a3b903e33e48c4
   languageName: node
   linkType: hard
 
@@ -1889,7 +1889,7 @@ __metadata:
   resolution: "petlibro-esphome-plaf109-ui@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
-    "@material-symbols/svg-400": "npm:^0.48.3"
+    "@material-symbols/svg-400": "npm:^0.49.0"
     "@tailwindcss/cli": "npm:^4.3.5"
     esbuild: "npm:^0.28.2"
     eslint: "npm:^10.16.0"
