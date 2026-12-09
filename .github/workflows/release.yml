@@ -53,7 +53,8 @@ jobs:
             docs: Documentation
             style: Code Style
             test: Tests
-            build: Build System & Dependencies
+            build: Build System
+            deps: Dependencies
             ci: Continuous Integration
             chore: Chores
 
