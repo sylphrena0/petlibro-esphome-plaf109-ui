@@ -19,15 +19,15 @@
     "@eslint/js": "^10.0.1",
     "@tailwindcss/cli": "^4.3.5",
     "esbuild": "^0.28.2",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-sonarjs": "^4.2.3",
     "husky": "^9.1.7",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
-    "@material-symbols/svg-400": "^0.50.0",
+    "@material-symbols/svg-400": "^0.51.0",
     "lit": "^3.3.3"
   }
 }
